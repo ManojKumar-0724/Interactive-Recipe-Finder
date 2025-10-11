@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart Interactive Recipe Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-left">
+      <div class="logo">🍽️ <span>Smart Recipe Finder</span></div>
+      <p class="tagline">Find recipes from what you already have</p>
+    </div>
+
+    <div class="header-right">
+      <button id="themeToggle" class="icon-btn" title="Toggle theme">🌙</button>
+      <button id="favoritesBtn" class="primary-outline">Favorites ❤️</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="search-section card">
+      <h2>Quick Search</h2>
+      <p class="muted">Enter ingredients separated by commas (e.g., tomato, cheese, onion)</p>
+
+      <div class="controls">
+        <input id="ingredientsInput" type="text" placeholder="tomato, cheese, onion" />
+        <button id="searchBtn" class="primary">Search</button>
+      </div>
+
+      <div id="historyContainer" class="history"></div>
+    </section>
+
+    <section id="resultsSection" class="results-section">
+      <div id="loader" class="loader hidden"></div>
+      <div id="recipesContainer" class="grid"></div>
+      <div id="message" class="message muted"></div>
+    </section>
+  </main>
+
+  <!-- Favorites Panel -->
+  <aside id="favoritesPanel" class="panel hidden">
+    <div class="panel-header">
+      <h3>Saved Favorites</h3>
+      <button id="closeFavorites" class="icon-btn">✖</button>
+    </div>
+    <div id="favoritesList" class="favorites-list"></div>
+    <div class="panel-footer">
+      <button id="clearFavorites" class="danger">Clear All</button>
+    </div>
+  </aside>
+
+  <!-- Recipe Details Modal -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content card">
+      <button id="closeModal" class="icon-btn close-modal">✖</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>Made  by <strong>Manoj Kumar P</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
